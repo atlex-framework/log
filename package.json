@@ -1,6 +1,6 @@
 {
   "name": "@atlex/log",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Structured logging for Atlex",
   "type": "module",
   "license": "MIT",
@@ -65,8 +65,8 @@
     }
   },
   "peerDependencies": {
-    "@atlex/config": "workspace:>=0.2.3",
-    "@atlex/core": "workspace:>=0.2.3"
+    "@atlex/config": "workspace:>=0.2.4",
+    "@atlex/core": "workspace:>=0.2.4"
   },
   "dependencies": {
     "@atlex/config": "workspace:*",
